@@ -1,1 +1,2 @@
 <h1><center>Welcome to the Fabulously Reimagined Wiki!</center></h1>
+'''Fabulously Reimagined''' is a modpack created to improve the Minecraft playing experience while maintaining Vanilla elements. Equipped with Sodium and other optimization mods, Fabulously Reimagined takes Minecraft to the next level.
